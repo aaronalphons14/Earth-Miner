@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { AppShell } from "@/components/layout/AppShell";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { OrbitControls, Environment, Grid, Html } from "@react-three/drei";
+import { OrbitControls, Grid, Html } from "@react-three/drei";
 import { useMemo, useRef, useState, useEffect } from "react";
 import * as THREE from "three";
 import {
@@ -320,7 +320,7 @@ export function TerrainRoute() {
             <Canvas camera={{ position: [-300, 1000, 300], fov: 45 }}>
               <ambientLight intensity={0.4} />
               <directionalLight position={[1000, 2000, 1000]} intensity={1.5} castShadow />
-              <Environment preset="city" />
+              <hemisphereLight args={["#f5efe6", "#3a2e24", 0.6]} />
               <SceneControls cameraPreset={cameraPreset} flyToBottom={flyToBottom} />
               <TerrainMesh mode={mode} visualMode={visualMode} onHover={setHoverInfo} />
               <Grid
@@ -343,7 +343,7 @@ export function TerrainRoute() {
               <Canvas camera={{ position: [-300, 1000, 300], fov: 45 }}>
                 <ambientLight intensity={0.4} />
                 <directionalLight position={[1000, 2000, 1000]} intensity={1.5} />
-                <Environment preset="city" />
+                <hemisphereLight args={["#f5efe6", "#3a2e24", 0.6]} />
                 <SceneControls cameraPreset={cameraPreset} flyToBottom={flyToBottom} />
                 <TerrainMesh mode="reconstructed" visualMode={visualMode} onHover={() => {}} />
                 <Grid

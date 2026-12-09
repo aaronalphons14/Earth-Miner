@@ -6,6 +6,30 @@ MineSentinel is a geospatial intelligence and inspection-support platform for mo
 
 > **Note:** MineSentinel does not automatically declare a legal violation. It identifies potential encroachment and generates prioritized inspection leads for human verification.
 
+![MineSentinel Command Center](docs/screenshots/command-center.png)
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%"><b>Lease Registry</b><br><img src="docs/screenshots/leases.png" alt="Lease Registry"></td>
+    <td width="50%"><b>Dual-Detector Workbench</b><br><img src="docs/screenshots/detections.png" alt="Detection Workbench"></td>
+  </tr>
+  <tr>
+    <td><b>3D Terrain Analysis</b><br><img src="docs/screenshots/terrain.png" alt="3D Terrain Analysis"></td>
+    <td><b>Imagery Archive</b><br><img src="docs/screenshots/imagery.png" alt="Imagery Archive"></td>
+  </tr>
+  <tr>
+    <td><b>Inspection Lead Tracker</b><br><img src="docs/screenshots/inspections.png" alt="Inspection Lead Tracker"></td>
+    <td><b>Monitoring History</b><br><img src="docs/screenshots/history.png" alt="Monitoring History"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>Compliance Reports</b><br><img src="docs/screenshots/reports.png" alt="Compliance Reports" width="50%"></td>
+  </tr>
+</table>
+
 ---
 
 ## Features
@@ -59,7 +83,7 @@ venv\Scripts\activate
 # macOS / Linux
 source venv/bin/activate
 
-pip install flask flask-cors sqlalchemy
+pip install -r backend/requirements.txt
 ```
 
 Seed the local SQLite database (`minesentinel.db`) and start the API server:
